@@ -1,0 +1,4 @@
+101, Alice Smith, 84
+102, Bob Johnson, 76
+103, Carol White, 59
+104, David Brown, 45
